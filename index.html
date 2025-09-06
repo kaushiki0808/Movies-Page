@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    h1{
+        text-align: center;
+        justify-content: center;
+        color:brown;
+    }
+    #container{
+        width: 60%;
+        /* border: 1px solid black; */
+        margin: auto;
+
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-gap: 40px;
+    }
+    #container>div{
+        display: flex;
+        border: 1px solid pink;
+        box-shadow : rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        border-radius: 10px;
+    }
+    #container>div>div{
+        margin-left: 20px;
+    }
+    img{
+        height:250px;
+        width:250px;
+    }
+    button{
+        background-color: pink;
+        padding:10px;
+        border-radius:10px;
+        cursor:wait;
+    }
+    h2,p{
+        color: rgb(52, 52, 118);
+    }
+    /* medium screen */
+    @media only screen and (min-width: 421px) and (max-width: 880px){
+        img{
+            border-radius: 50%;
+        }
+        #container>div{
+            flex-direction: column;
+            padding: 20px;
+        }
+        #container{
+            grid-template-columns: repeat(1, 1fr);
+            grid-template-rows: auto;
+        }
+        p,h2{
+            color: brown;
+            /* font-style: italic; */
+        }
+
+    }
+    /* small */
+    @media only screen and (min-width: 80px) and (max-width: 420px){
+        img{
+            border-radius: 50%;
+        }
+    }
+</style>
+<body>
+    <h1>Just Movies</h1>
+    <div id="container">
+        <div>
+            <img src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/bda6cd53570573.5938fd77e82a7.jpg" alt="Poster1">
+            <div>
+                <h1>Half Girlfriend</h1>
+                <p>Reloading on 19 May, 2017</p>
+                <button>Book Ticket</button>
+            </div>
+
+
+    </div>
+    <div>
+        <img src="https://e1.pxfuel.com/desktop-wallpaper/257/628/desktop-wallpaper-dear-comrade-movie-pre-release-event-poster-dear-comrade.jpg" alt="Poster2">
+        <div>
+        <h1>Dear Comrade</h1>
+        <p>Reloading on 26 July, 2019</p>
+        <button>Book Ticket</button>
+    </div>
+</div>
+
+    <div>
+        <img src="https://tse2.mm.bing.net/th/id/OIP.No3W-m1q8pQd_qPrZ1PnzgHaLH?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Poster3">
+        <div>
+        <h1>Aashiqui 2</h1>
+        <p>Reloading on 26 April, 2013</p>
+        <button>Book Ticket</button>
+    </div>
+    </div>
+
+    <div>
+        <img src="https://tse4.mm.bing.net/th/id/OIP.p1XsOuYXi5UlRAo2LZZGPwHaKu?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Poster4">
+        <div>
+        <h1>Sanam Teri Kasam</h1>
+        <p>Reloading on 5 Feb, 2016</p>
+        <button>Book Ticket</button>
+    </div>
+    </div>
+
+    <div>
+        <img src="https://tse1.mm.bing.net/th/id/OIP.NZyicaVZRfqHL_-GSbQenAHaKt?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Poster5">
+        <div>
+        <h1>Stree</h1>
+        <p>Reloading on 15 Aug, 2024</p>
+        <button>Book Ticket</button>
+    </div>
+    </div>
+
+    <div>
+        <img src="https://images.filmibeat.com/img/popcorn/movie_posters/saiyaara-20250602185108-23732.jpg" alt="Poster7">
+        <div>
+        <h1>Saiyaara</h1>
+        <p>Reloading on 18 July, 2025</p>
+        <button>Book Ticket</button>
+    </div>
+    </div>
+</div>
+</body>
+</html>
